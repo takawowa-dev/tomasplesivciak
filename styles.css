@@ -60,6 +60,17 @@ body {
     background: #000;
 }
 
+.divider::before {
+    content: "";
+    position: absolute;
+    width: 10px;
+    height: 80%;
+    background: #000;
+    left: 50%;
+    bottom: 100%;
+    transform: translateX(-50%);
+}
+
 /* ========== PROJECT WRAPPER ========== */
 .project {
     padding: 20px 40px 40px 40px;
