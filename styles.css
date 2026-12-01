@@ -43,9 +43,21 @@ body {
 
 /* ========== DIVIDER ========== */
 .divider {
-    height: 10px;
+    height: 1px;
     background: #000;
     margin: 20px 40px;
+    position: relative;
+}
+
+.divider::after {
+    content: "";
+    position: absolute;
+    left: 10%;
+    width: 40%;
+    height: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #000;
 }
 
 /* ========== PROJECT WRAPPER ========== */
