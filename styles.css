@@ -79,6 +79,8 @@ body {
 
 .vertical-third {
     left: 33.333%;
+    top: 100%;
+    bottom: auto;
 }
 
 /* ========== PROJECT WRAPPER ========== */
