@@ -41,7 +41,9 @@ body {
     line-height: 1.4;
 }
 
+
 /* ========== DIVIDER ========== */
+
 .divider {
     height: 1px;
     background: #000;
@@ -49,6 +51,7 @@ body {
     position: relative;
 }
 
+/* Thicker horizontal line */
 .divider::after {
     content: "";
     position: absolute;
@@ -60,26 +63,22 @@ body {
     background: #000;
 }
 
-.divider::before {
-    content: "";
+/* Vertical lines */
+.vertical-line {
     position: absolute;
     width: 10px;
-    height: 80%;
+    height: 80px;
     background: #000;
-    left: 50%;
     bottom: 100%;
     transform: translateX(-50%);
 }
 
-.divider::after {
-    content: "";
-    position: absolute;
-    width: 10px;
-    height: 80%;
-    background: #000;
+.vertical-center {
+    left: 50%;
+}
+
+.vertical-third {
     left: 33.333%;
-    bottom: 100%;
-    transform: translateX(-50%);
 }
 
 /* ========== PROJECT WRAPPER ========== */
