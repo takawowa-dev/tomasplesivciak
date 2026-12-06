@@ -51,32 +51,6 @@ body {
     position: relative;
 }
 
-/* Thicker horizontal line */
-.divider::after {
-    content: "";
-    position: absolute;
-    left: 10%;
-    width: 40%;
-    height: 20px;
-    top: 50%;
-    transform: translateY(-50%);
-    background: #000;
-}
-
-/* Vertical lines */
-.vertical-line {
-    position: absolute;
-    width: 10px;
-    height: 80px;
-    background: #000;
-    bottom: 100%;
-    transform: translateX(-50%);
-}
-
-.vertical-center {
-    left: 33%;
-}
-
 /* ========== PROJECT WRAPPER ========== */
 .project {
     padding: 20px 40px 40px 40px;
