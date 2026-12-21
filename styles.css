@@ -91,6 +91,14 @@ body {
     text-decoration: underline;
 }
 
+.instagram-note a,
+.instagram-note a:visited,
+.instagram-note a:hover,
+.instagram-note a:active {
+    color: inherit;
+    text-decoration: none;
+}
+
 /* ========== RESPONSIVE ========== */
 @media (max-width: 768px) {
 
