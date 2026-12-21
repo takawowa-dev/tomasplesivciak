@@ -105,8 +105,12 @@ body {
     left: 50%;
     transform: translateX(-50%);
 
+    font-family: Arial, sans-serif;
     font-size: 9px;
+    font-weight: 400;
+    color: #000;
     opacity: 0.5;
+
     white-space: nowrap;
     text-align: center;
     z-index: 9999;
