@@ -71,6 +71,26 @@ body {
     font-weight: 700;
 }
 
+.instagram-note {
+    position: fixed;
+    bottom: 30px;
+    left: 30px;
+
+    font-family: inherit;
+    font-size: inherit;
+    font-weight: inherit;
+    color: inherit;
+}
+
+.instagram-note a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.instagram-note a:hover {
+    text-decoration: underline;
+}
+
 /* ========== RESPONSIVE ========== */
 @media (max-width: 768px) {
 
