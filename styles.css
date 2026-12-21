@@ -116,6 +116,14 @@ body {
     z-index: 9999;
 }
 
+.project-note {
+    font-family: inherit;
+    font-size: inherit;
+    font-weight: inherit;
+    line-height: inherit;
+    color: inherit;
+}
+
 /* ========== RESPONSIVE ========== */
 @media (max-width: 768px) {
 
